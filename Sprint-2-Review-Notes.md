@@ -1,0 +1,4 @@
+- Try to merge the CRUD ++ in a way with app
+- get update fixed
+- fix up layout
+- get mood picker implemented
